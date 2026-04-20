@@ -67,24 +67,8 @@ function googleTranslateElementInit() {
 
     </div>
 	
-	
     </div>
 
-
-
-
-
-
-
-<!--<style>
-	body{
-  background: url('img/tempo.jpg') center center no-repeat fixed; 
-  -webkit-background-size: cover;
-  -moz-background-size: cover;
-  -o-background-size: cover;
-  background-size: cover;
-}	
- </style>-->
 </body>
 
 </html>
